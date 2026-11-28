@@ -1,6 +1,6 @@
 # Hi, I'm Lucian 👋
 
-**Backend Software Engineer · AI Orchestrator · Building software with AI agents since they became real tools**
+**Backend Software Engineer · AI Orchestrator · Building software with AI agents since they became real tools**<br>
 Based in Cluj-Napoca, Romania 🇷🇴 · [lolotech.io](https://lolotech.io) · [LinkedIn](https://www.linkedin.com/in/lucian-olosutean-71831653) · [lolotechio@gmail.com](mailto:lolotechio@gmail.com)
 
 ### 🤖 AI orchestration: what I'm passionate about
