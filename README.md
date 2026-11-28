@@ -12,6 +12,8 @@ I believe the future of software engineering is engineers **orchestrating AI age
 - **Automate the repetitive:** I hand boilerplate, migrations, test scaffolding and workflow chores to AI so the time goes into design and hard problems.
 - **Keep learning:** agents, tooling and best practices change monthly, and I enjoy following and experimenting with what's new.
 
+👉 **See it in practice:** [ai-orchestrated-backend](https://github.com/lolotechio/ai-orchestrated-backend) is my playbook (specs, review checklist, prompts) plus a Java 21 API built with it, commit by commit, including what the human review caught.
+
 ### ⚙️ The foundation: backend engineering since 2013
 
 I design and build scalable, fault-tolerant backend systems: microservices, message-driven services with RabbitMQ, caching with Redis, and PostgreSQL data layers. I like understanding the business problem first and then shipping solid solutions, often under pressure.
@@ -52,7 +54,7 @@ I design and build scalable, fault-tolerant backend systems: microservices, mess
 - 💍 **[Weddnesday](https://weddnesday.com)**: an AI-assisted wedding website builder I built and run end to end (Next.js, RSVPs, guest lists, Stripe payments).
 - 🌐 **Websites for small businesses**: simple presentation sites for local businesses. [Details →](https://lolotech.io)
 
-Source code for live products stays private. What's public here is demos and learning work, e.g. [circuitbreaker](https://github.com/lolotechio/circuitbreaker) (the Circuit Breaker pattern in TypeScript).
+Source code for live products stays private. What's public here is demos and learning work, e.g. [ai-orchestrated-backend](https://github.com/lolotechio/ai-orchestrated-backend) and [circuitbreaker](https://github.com/lolotechio/circuitbreaker) (the Circuit Breaker pattern in TypeScript).
 
 ---
 
